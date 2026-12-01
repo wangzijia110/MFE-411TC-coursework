@@ -1,0 +1,94 @@
+{
+  "dataset_doi": "10.7910/DVN/6C3JR1",
+  "zip_name": "dataverse_files.zip",
+  "files": {
+    "TEP_FaultFree_Training.RData": {
+      "bytes": 24678017,
+      "zip_crc32": "4d38b377",
+      "md5": "ec126484534331f85001d8c4ebce6d17",
+      "sha256": "12d1055b852763fac09ef36bd7c9612a800c8bf7b6f75f344d12119206f9e940",
+      "md5_matches_visible_dataverse_prefix_and_suffix": true,
+      "validated_data": {
+        "r_object": "fault_free_training",
+        "rows": 250000,
+        "columns": 55,
+        "feature_columns": 52,
+        "fault_numbers": [
+          0
+        ],
+        "simulation_runs_per_fault": 500,
+        "samples_per_run": 500,
+        "complete_unique_fault_run_sample_keys": true,
+        "nonfinite_feature_values": 0
+      }
+    },
+    "TEP_FaultFree_Testing.RData": {
+      "bytes": 47327663,
+      "zip_crc32": "09d2921d",
+      "md5": "38ad9810fc871026157086ae2c2f0ee9",
+      "sha256": "4f45afafa469793eeb7203fb9ed10ed0b1724c73c9c95537f15a0889ade0ebd4",
+      "md5_matches_visible_dataverse_prefix_and_suffix": true,
+      "validated_data": {
+        "r_object": "fault_free_testing",
+        "rows": 480000,
+        "columns": 55,
+        "feature_columns": 52,
+        "fault_numbers": [
+          0
+        ],
+        "simulation_runs_per_fault": 500,
+        "samples_per_run": 960,
+        "complete_unique_fault_run_sample_keys": true,
+        "nonfinite_feature_values": 0
+      }
+    },
+    "TEP_Faulty_Testing.RData": {
+      "bytes": 836882037,
+      "zip_crc32": "7795c23e",
+      "md5": "556bdb64c83021bc0c5f92e427753565",
+      "sha256": "c2f1aabc77498efda4d5f9ad81ecc829e2fcd98752b84cf5b2a06558cabacc36",
+      "md5_matches_visible_dataverse_prefix_and_suffix": true,
+      "validated_data": {
+        "r_object": "faulty_testing",
+        "rows": 9600000,
+        "columns": 55,
+        "feature_columns": 52,
+        "fault_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "simulation_runs_per_fault": 500,
+        "samples_per_run": 960,
+        "complete_unique_fault_run_sample_keys": true,
+        "nonfinite_feature_values": 0
+      }
+    }
+  },
+  "normal_train_test_exact_overlap_check": {
+    "compared_samples_from_start_of_each_run": 500,
+    "train_runs": 500,
+    "test_runs": 500,
+    "matching_sequence_pairs_by_same_run_id": 0,
+    "matching_sequence_fingerprints_across_all_run_ids": 0,
+    "training_unique_run_fingerprints": 500,
+    "testing_unique_prefix_fingerprints": 500
+  }
+}

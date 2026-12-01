@@ -1,0 +1,11 @@
+# Keep input data and local builds outside the submission.
+data/
+.local-dependencies/
+.review/
+.venv/
+figures/
+__pycache__/
+*.pyc
+*.RData
+*.zip
+results/run_metrics.csv
