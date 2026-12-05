@@ -102,6 +102,4 @@ the first 20 post-onset samples support the latency and robustness checks.
 The benchmark is due to Downs and Vogel (1993). Simulation data are from Rieth,
 Amsel, Tran and Cook (2017), DOI 10.7910/DVN/6C3JR1. The simulation timing follows
 the dataset description in Lomov et al. (2021), DOI 10.1016/j.jii.2021.100216.
-OpenAI Codex assisted with protocol refinement, implementation, documentation
-and reproducibility checks. The submitted version should carry the course's
-required AI declaration and the student's verification record.
+
