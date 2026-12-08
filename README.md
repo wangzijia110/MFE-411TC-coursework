@@ -103,3 +103,6 @@ The benchmark is due to Downs and Vogel (1993). Simulation data are from Rieth,
 Amsel, Tran and Cook (2017), DOI 10.7910/DVN/6C3JR1. The simulation timing follows
 the dataset description in Lomov et al. (2021), DOI 10.1016/j.jii.2021.100216.
 
+## AI assistance
+
+AI tools assisted with two tasks: reviewing the initial Python code and its syntax, where the tool identified syntax errors and proposed corrections that were checked and applied, and polishing the grammar of the initial English draft of the report. All suggested changes were verified, and the author remains responsible for the submitted work.
